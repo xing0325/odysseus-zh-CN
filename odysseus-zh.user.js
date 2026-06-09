@@ -8,6 +8,8 @@
 // @author       xing0325
 // @match        http://localhost:7000/*
 // @match        http://127.0.0.1:7000/*
+// @match        http://localhost:7860/*
+// @match        http://127.0.0.1:7860/*
 // @run-at       document-start
 // @grant        none
 // @license      MIT
@@ -19,7 +21,7 @@
 /*
  * Odysseus zh-CN overlay — runtime UI translation (Simplified Chinese).
  * GENERATED FILE is zh-CN.js. Edit THIS template, then rebuild:
- *     cd C:\Users\david\odysseus\static\js && py -3.12 build-zh.py
+ *     cd src && python build.py
  * Disable at runtime:  localStorage.setItem('odysseusZh','off')  then reload.
  * Re-enable:           localStorage.removeItem('odysseusZh')     then reload.
  */

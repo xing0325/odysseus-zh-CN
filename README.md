@@ -11,6 +11,8 @@
 
 > 没收录的英文留着也无所谓，欢迎提 issue / PR 补漏译。
 
+> 🚀 **完全没装过 Odysseus？** 看 **[DEPLOY.md](DEPLOY.md)** —— 从零（装 Odysseus → 套上中文补丁）到真正能用的完整部署指南。
+
 ---
 
 ## 效果预览
@@ -24,11 +26,11 @@
 适合：自己一个人用、不想动 Odysseus 文件、希望 Odysseus 更新后也不失效。
 
 1. 浏览器装 **[Tampermonkey](https://www.tampermonkey.net/)**（油猴）扩展
-2. 点这里安装脚本 👉 **[odysseus-zh.user.js](../../raw/main/odysseus-zh.user.js)**
+2. 点这里安装脚本 👉 **[odysseus-zh.user.js](https://raw.githubusercontent.com/xing0325/odysseus-zh-CN/main/odysseus-zh.user.js)**
    （油猴会弹出安装页，点“安装”即可；或复制该文件 raw 链接，在油猴里“新建脚本”粘贴保存）
 3. 打开 `http://localhost:7000` —— 界面自动变中文 🎉
 
-> **端口/地址不是默认的？** 如果你的 Odysseus 不在 `localhost:7000`（比如换了端口、或在局域网 IP / Docker 上），在油猴里编辑本脚本，照着 `@match` 那几行加一条你的地址，例如：
+> **端口/地址不是默认的？** 脚本已内置 `localhost:7000`（Windows/Linux 默认）和 `localhost:7860`（macOS 原生默认，AirPlay 常占 7000）。如果你的 Odysseus 在别的端口、或局域网 IP / Docker 上，在油猴里编辑本脚本，照着 `@match` 那几行加一条你的地址，例如：
 > `// @match http://192.168.1.10:7000/*`
 
 ---

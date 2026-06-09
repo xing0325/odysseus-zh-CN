@@ -50,6 +50,8 @@ header = "\n".join([
     "// @author       xing0325",
     "// @match        http://localhost:7000/*",
     "// @match        http://127.0.0.1:7000/*",
+    "// @match        http://localhost:7860/*",
+    "// @match        http://127.0.0.1:7860/*",
     "// @run-at       document-start",
     "// @grant        none",
     "// @license      MIT",
